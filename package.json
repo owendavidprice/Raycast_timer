@@ -1,0 +1,23 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "raycast-timer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simple Raycast timer extension for Windows with alarm",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "ray dev",
+    "build": "ray build",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@raycast/api": "^1.80.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "schemaVersion": 1,
+  "name": "timer",
+  "title": "Timer",
+  "description": "Simple countdown timer with an alarm (Windows)",
+  "icon": "assets/icon.svg",
+  "author": "Owen Price",
+  "owner": "owendavidprice",
+  "categories": ["productivity"],
+  "access": { "permissions": [] },
+  "commands": [
+    {
+      "name": "start-timer",
+      "title": "Start Timer",
+      "subtitle": "Countdown with Alarm",
+      "description": "Choose a duration and start a countdown",
+      "mode": "view",
+      "keywords": ["timer", "countdown", "alarm"],
+      "icon": "assets/icon.svg"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.80.0"
+  }
+}
+
